@@ -1,0 +1,14 @@
+[project]
+name = "pm-layerforge"
+description = "Photoshop-like layered canvas editor for ComfyUI. Multi-layer compositing, masking, blend modes, outpainting, with BiRefNet background/person removal. Forked from Azornes/Comfyui-LayerForge."
+version = "2.0.0"
+license = { text = "MIT License" }
+dependencies = ["torch", "torchvision", "transformers", "aiohttp", "numpy", "tqdm", "Pillow"]
+
+[project.urls]
+Repository = "https://github.com/rafstahelin/pm-layerforge"
+
+[tool.comfy]
+PublisherId = "rafstahelin"
+DisplayName = "pm-layerforge"
+Icon = ""
